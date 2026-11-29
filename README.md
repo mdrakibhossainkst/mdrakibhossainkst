@@ -1,14 +1,14 @@
 ![HELLO WORLD — Welcome to my profile](banner.png)
 
-<img align="right" src="mascot.png" width="280" alt="Nexa cloud mascot with a paper plane" />
+<img align="right" src="desk.webp" width="300" alt="A glowing developer desk with a laptop and a phone running apps" />
 
 ### 👋 I'M RAKIB!
 
-*Software Developer (Desktop Apps / Storyteller)*
+*Software Developer (Desktop & Mobile Apps / Storyteller)*
 
-I am a developer from Bangladesh building desktop software that feels fast, clean and premium — with a huge love for Tauri, React, Rust and TypeScript.
+I am a developer from Bangladesh building apps for the computer and the phone that feel fast, clean and premium — with a huge love for Tauri, React, Rust, TypeScript and Kotlin.
 
-- ✨ I'm currently building **Nexa TG Drive** — your Telegram account, as a personal cloud drive
+- ✨ I build **the Nexa apps** — simple tools for everyday life, on Windows, macOS, Linux and Android
 - 🌱 Student of life :) — I believe that every day is a learning opportunity
 - 🆓 **No ads. No paywall.** Every feature free, for everyone
 - 🎬 I make **Bangla story videos** — short stories, told simply, in my own voice
@@ -20,14 +20,20 @@ I am a developer from Bangladesh building desktop software that feels fast, clea
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 <table>
 <tr>
-<td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-tg-drive"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tg-drive/main/assets/readme/nexa-icon.svg" width="110" alt="Nexa TG Drive logo" /></a></td>
-<td><h3><a href="https://github.com/mdrakibhossainkst/nexa-tg-drive">Nexa TG Drive</a></h3><p><i>Your Telegram account, as a personal cloud drive.</i></p><p>Saved Messages is home. Channels are folders. Upload, download, preview and stream — on Windows, macOS and Android.</p><p><a href="https://github.com/mdrakibhossainkst/nexa-tg-drive"><b>See the project →</b></a></p></td>
+<td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-tg-drive"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tg-drive/main/assets/readme/nexa-icon.svg" width="100" alt="Nexa TG Drive logo" /></a></td>
+<td><h3><a href="https://github.com/mdrakibhossainkst/nexa-tg-drive">Nexa TG Drive</a></h3><p><i>Your Telegram account, as a personal cloud drive.</i></p><p>Saved Messages is home. Channels are folders. Upload, download, preview and stream — on Windows, macOS, Linux and Android.</p><p><a href="https://nexatgdrive.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-tg-drive"><b>See the project →</b></a></p></td>
+</tr>
+<tr>
+<td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-tube"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tube/main/assets/readme/nexatube-mark.png" width="100" alt="NexaTube logo" /></a></td>
+<td><h3><a href="https://github.com/mdrakibhossainkst/nexa-tube">NexaTube</a></h3><p><i>YouTube &amp; YouTube Music — no ads, no tracking, no login.</i></p><p>Background play, a floating mini player, downloads and MP3, synced lyrics — on Android, Windows, macOS and Linux.</p><p><a href="https://nexatube.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-tube"><b>See the project →</b></a></p></td>
 </tr>
 </table>
+
+<p><sub>More apps are on the way — they will show up here as they ship.</sub></p>
 
 ---
 
@@ -47,6 +53,8 @@ I am a developer from Bangladesh building desktop software that feels fast, clea
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
 <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust" />
 <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 </p>
