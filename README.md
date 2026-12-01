@@ -35,6 +35,10 @@ I am a developer from Bangladesh building apps for the computer and the phone th
 <td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-browser"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-browser/main/assets/logo.png" width="100" alt="Nexa Browser logo" /></a></td>
 <td><h3><a href="https://github.com/mdrakibhossainkst/nexa-browser">Nexa Browser</a></h3><p><i>A fast, private browser, powered by Chromium.</i></p><p>Fast, private Chromium-powered web browser for Windows, macOS, Linux and Android — built-in ad &amp; tracker blocker, Chrome extensions, no account needed.</p><p><a href="https://nexabrowser.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-browser"><b>See the project →</b></a></p></td>
 </tr>
+<tr>
+<td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-keyboard"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/logo.png" width="100" alt="Nexa Keyboard logo" /></a></td>
+<td><h3><a href="https://github.com/mdrakibhossainkst/nexa-keyboard">Nexa Keyboard</a></h3><p><i>Type Bangla your way — beautifully.</i></p><p>Bangla &amp; English keyboard for Android, Windows and macOS — Avro phonetic, Probhat, Jatiyo, and Bijoy 52 (ANSI for SutonnyMJ) with a built-in Unicode ⇄ Bijoy converter.</p><p><a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-keyboard"><b>See the project →</b></a></p></td>
+</tr>
 </table>
 
 <p><sub>More apps are on the way — they will show up here as they ship.</sub></p>
