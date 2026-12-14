@@ -32,10 +32,6 @@ I am a developer from Bangladesh building apps for the computer and the phone th
 <td><h3><a href="https://github.com/mdrakibhossainkst/nexa-tube">NexaTube</a></h3><p><i>YouTube &amp; YouTube Music — no ads, no tracking, no login.</i></p><p>Background play, a floating mini player, downloads and MP3, synced lyrics — on Android, Windows, macOS and Linux.</p><p><a href="https://nexatube.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-tube"><b>See the project →</b></a></p></td>
 </tr>
 <tr>
-<td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-browser"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-browser/main/assets/logo.png" width="100" alt="Nexa Browser logo" /></a></td>
-<td><h3><a href="https://github.com/mdrakibhossainkst/nexa-browser">Nexa Browser</a></h3><p><i>A fast, private browser, powered by Chromium.</i></p><p>Fast, private Chromium-powered web browser for Windows, macOS, Linux and Android — built-in ad &amp; tracker blocker, Chrome extensions, no account needed.</p><p><a href="https://nexabrowser.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-browser"><b>See the project →</b></a></p></td>
-</tr>
-<tr>
 <td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-keyboard"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/logo.png" width="100" alt="Nexa Keyboard logo" /></a></td>
 <td><h3><a href="https://github.com/mdrakibhossainkst/nexa-keyboard">Nexa Keyboard</a></h3><p><i>Type Bangla your way — beautifully.</i></p><p>Bangla &amp; English keyboard for Android, Windows and macOS — Avro phonetic, Probhat, Jatiyo, and Bijoy 52 (ANSI for SutonnyMJ) with a built-in Unicode ⇄ Bijoy converter.</p><p><a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-keyboard"><b>See the project →</b></a></p></td>
 </tr>
@@ -44,8 +40,8 @@ I am a developer from Bangladesh building apps for the computer and the phone th
 <p><sub>More apps are on the way — they will show up here as they ship.</sub></p>
 
 <p align="center">
-<a href="https://nexahubapps.pages.dev/"><img src="nexa-hub.png" width="72" alt="Nexa Hub logo" /></a><br />
-<a href="https://nexahubapps.pages.dev/"><b>Explore all my apps → Nexa Hub</b></a><br />
+<a href="https://nexasoftwarehub.pages.dev/"><img src="nexa-hub.png" width="72" alt="Nexa Software Hub logo" /></a><br />
+<a href="https://nexasoftwarehub.pages.dev/"><b>Explore all my apps → Nexa Software Hub</b></a><br />
 <sub>All Nexa apps in one place</sub>
 </p>
 
