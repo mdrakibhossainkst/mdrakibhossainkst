@@ -40,7 +40,7 @@ I am a developer from Bangladesh building apps for the computer and the phone th
 <p><sub>More apps are on the way — they will show up here as they ship.</sub></p>
 
 <p align="center">
-<a href="https://nexasoftwarehub.pages.dev/"><img src="nexa-hub.png" width="72" alt="Nexa Software Hub logo" /></a><br />
+<a href="https://nexasoftwarehub.pages.dev/"><img src="nexa-software-hub.png" width="72" alt="Nexa Software Hub logo" /></a><br />
 <a href="https://nexasoftwarehub.pages.dev/"><b>Explore all my apps → Nexa Software Hub</b></a><br />
 <sub>All Nexa apps in one place</sub>
 </p>
