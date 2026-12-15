@@ -33,7 +33,7 @@ I am a developer from Bangladesh building apps for the computer and the phone th
 </tr>
 <tr>
 <td width="130" align="center"><a href="https://github.com/mdrakibhossainkst/nexa-keyboard"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/logo.png" width="100" alt="Nexa Keyboard logo" /></a></td>
-<td><h3><a href="https://github.com/mdrakibhossainkst/nexa-keyboard">Nexa Keyboard</a></h3><p><i>Type Bangla your way — beautifully.</i></p><p>Bangla &amp; English keyboard for Android, Windows and macOS — Avro phonetic, Probhat, Jatiyo, and Bijoy 52 (ANSI for SutonnyMJ) with a built-in Unicode ⇄ Bijoy converter.</p><p><a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-keyboard"><b>See the project →</b></a></p></td>
+<td><h3><a href="https://github.com/mdrakibhossainkst/nexa-keyboard">Nexa Keyboard</a></h3><p><i>Type Bangla your way — beautifully.</i></p><p>Bangla &amp; English keyboard for Android, iPhone, Windows and macOS — Avro phonetic, Probhat, Jatiyo, and Bijoy 52 (ANSI for SutonnyMJ) with a built-in Unicode ⇄ Bijoy converter.</p><p><a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> · <a href="https://github.com/mdrakibhossainkst/nexa-keyboard"><b>See the project →</b></a></p></td>
 </tr>
 </table>
 
